@@ -1,0 +1,17 @@
+{
+  "id": 39,
+  "name": "W-MAKE Theme",
+  "user_selectable": true,
+  "color_scheme": null,
+  "fields_count": 1,
+  "files": [
+    {
+      "field_id": 718,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 4750
+    }
+  ]
+}

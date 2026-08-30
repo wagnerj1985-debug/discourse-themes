@@ -1,0 +1,113 @@
+{
+  "id": 23,
+  "name": "Material Design Theme",
+  "user_selectable": true,
+  "color_scheme": null,
+  "fields_count": 13,
+  "files": [
+    {
+      "field_id": 504,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "color_definitions",
+      "filename": "common_color_definitions.txt",
+      "bytes": 105
+    },
+    {
+      "field_id": 506,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "head_tag",
+      "filename": "common_head_tag.html",
+      "bytes": 90
+    },
+    {
+      "field_id": 501,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "roboto",
+      "filename": "common_roboto.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 502,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "roboto-bold",
+      "filename": "common_roboto-bold.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 503,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "roboto-italic",
+      "filename": "common_roboto-italic.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 692,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_dark",
+      "filename": "common_screenshot_dark.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 691,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_light",
+      "filename": "common_screenshot_light.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 505,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 3516
+    },
+    {
+      "field_id": 507,
+      "target_id": 1,
+      "target_name": "desktop",
+      "name": "scss",
+      "filename": "desktop_scss.scss",
+      "bytes": 5890
+    },
+    {
+      "field_id": 509,
+      "target_id": 2,
+      "target_name": "mobile",
+      "name": "scss",
+      "filename": "mobile_scss.scss",
+      "bytes": 1262
+    },
+    {
+      "field_id": 508,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en",
+      "filename": "translations_en.yml",
+      "bytes": 115
+    },
+    {
+      "field_id": 510,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "sidebar",
+      "filename": "extra_scss_sidebar.txt",
+      "bytes": 552
+    },
+    {
+      "field_id": 693,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 2256
+    }
+  ]
+}

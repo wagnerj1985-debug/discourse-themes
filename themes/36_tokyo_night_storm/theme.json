@@ -1,0 +1,36 @@
+{
+  "id": 36,
+  "name": "Tokyo Night Storm",
+  "user_selectable": true,
+  "color_scheme": {
+    "id": 41,
+    "name": "Tokyo Night Storm",
+    "theme_id": null,
+    "colors": {
+      "highlight": "e0af68",
+      "danger": "f7768e",
+      "success": "9ece6a",
+      "love": "f7768e",
+      "primary": "c0caf5",
+      "tertiary": "7aa2f7",
+      "header_primary": "c0caf5",
+      "secondary": "1a1b2e",
+      "header_background": "13141f",
+      "highlight_text": "1a1b2e",
+      "selected": "2a2d3e",
+      "hover": "1f2033",
+      "quaternary": "bb9af7"
+    }
+  },
+  "fields_count": 1,
+  "files": [
+    {
+      "field_id": 715,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 12133
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": 38,
+  "name": "Catppuccin Mocha Ultra",
+  "user_selectable": true,
+  "color_scheme": {
+    "id": 43,
+    "name": "Catppuccin Mocha Ultra",
+    "theme_id": null,
+    "colors": {
+      "header_background": "181825",
+      "header_primary": "cdd6f4",
+      "highlight": "f9e2af",
+      "danger": "f38ba8",
+      "success": "a6e3a1",
+      "love": "f5c2e7",
+      "primary": "cdd6f4",
+      "tertiary": "cba6f7",
+      "quaternary": "89b4fa",
+      "secondary": "1e1e2e",
+      "highlight_text": "1e1e2e",
+      "hover": "313244",
+      "selected": "45475a"
+    }
+  },
+  "fields_count": 2,
+  "files": [
+    {
+      "field_id": 719,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "head_tag",
+      "filename": "common_head_tag.html",
+      "bytes": 699
+    },
+    {
+      "field_id": 717,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 12426
+    }
+  ]
+}

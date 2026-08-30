@@ -1,0 +1,28 @@
+{
+  "id": 1,
+  "name": "Default",
+  "user_selectable": true,
+  "color_scheme": {
+    "id": 3,
+    "name": "WCAG Dark",
+    "theme_id": null,
+    "colors": {
+      "primary-medium": "999999",
+      "primary-low-mid": "888888",
+      "secondary": "0c0c0c",
+      "tertiary": "759AFF",
+      "quaternary": "759AFF",
+      "header_background": "000000",
+      "header_primary": "ffffff",
+      "highlight": "3369FF",
+      "selected": "0d2569",
+      "hover": "002382",
+      "danger": "FF697A",
+      "success": "70B880",
+      "love": "9D256B",
+      "primary": "b2c0cd"
+    }
+  },
+  "fields_count": 0,
+  "files": []
+}

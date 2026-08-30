@@ -1,0 +1,57 @@
+{
+  "id": 40,
+  "name": "Discourse Phosphor Icons",
+  "user_selectable": false,
+  "color_scheme": null,
+  "fields_count": 6,
+  "files": [
+    {
+      "field_id": 759,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "icons-sprite",
+      "filename": "common_icons-sprite.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 764,
+      "target_id": 3,
+      "target_name": "settings",
+      "name": "yaml",
+      "filename": "settings_yaml.yml",
+      "bytes": 197
+    },
+    {
+      "field_id": 763,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en",
+      "filename": "translations_en.yml",
+      "bytes": 313
+    },
+    {
+      "field_id": 761,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/phosphor-icons.js",
+      "filename": "javascript_discourse_api-initializers_phosphor-icons.js",
+      "bytes": 703
+    },
+    {
+      "field_id": 762,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/lib/icon-map.js",
+      "filename": "javascript_discourse_lib_icon-map.js",
+      "bytes": 12790
+    },
+    {
+      "field_id": 760,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 313
+    }
+  ]
+}

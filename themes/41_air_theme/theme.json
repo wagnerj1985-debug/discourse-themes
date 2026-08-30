@@ -1,0 +1,131 @@
+{
+  "id": 41,
+  "name": "Air Theme",
+  "user_selectable": false,
+  "color_scheme": {
+    "id": 46,
+    "name": "air-light",
+    "theme_id": 41,
+    "colors": {
+      "primary": "1c1c1c",
+      "secondary": "f9fcff",
+      "tertiary": "3877e5",
+      "quaternary": "7e8b93",
+      "header_background": "f9fcff",
+      "header_primary": "122b43",
+      "highlight": "e6cb37",
+      "selected": "e1ebfb",
+      "hover": "f2f2f2",
+      "danger": "d05454",
+      "success": "71bd9f",
+      "love": "c16ad7"
+    }
+  },
+  "fields_count": 13,
+  "files": [
+    {
+      "field_id": 769,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "header",
+      "filename": "common_header.html",
+      "bytes": 41
+    },
+    {
+      "field_id": 766,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_dark",
+      "filename": "common_screenshot_dark.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 765,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_light",
+      "filename": "common_screenshot_light.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 768,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 11478
+    },
+    {
+      "field_id": 770,
+      "target_id": 1,
+      "target_name": "desktop",
+      "name": "scss",
+      "filename": "desktop_scss.scss",
+      "bytes": 83
+    },
+    {
+      "field_id": 773,
+      "target_id": 2,
+      "target_name": "mobile",
+      "name": "scss",
+      "filename": "mobile_scss.scss",
+      "bytes": 5179
+    },
+    {
+      "field_id": 772,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en",
+      "filename": "translations_en.yml",
+      "bytes": 81
+    },
+    {
+      "field_id": 774,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "chat-desktop",
+      "filename": "extra_scss_chat-desktop.txt",
+      "bytes": 1018
+    },
+    {
+      "field_id": 775,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "chat-mobile",
+      "filename": "extra_scss_chat-mobile.txt",
+      "bytes": 146
+    },
+    {
+      "field_id": 776,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "showcased-categories",
+      "filename": "extra_scss_showcased-categories.txt",
+      "bytes": 307
+    },
+    {
+      "field_id": 777,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "sidebar-desktop",
+      "filename": "extra_scss_sidebar-desktop.txt",
+      "bytes": 808
+    },
+    {
+      "field_id": 771,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/initializers/init-topic-excerpts.js",
+      "filename": "javascript_discourse_initializers_init-topic-excerpts.js",
+      "bytes": 175
+    },
+    {
+      "field_id": 767,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 1234
+    }
+  ]
+}

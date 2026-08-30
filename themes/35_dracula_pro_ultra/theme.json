@@ -1,0 +1,36 @@
+{
+  "id": 35,
+  "name": "Dracula Pro Ultra",
+  "user_selectable": true,
+  "color_scheme": {
+    "id": 45,
+    "name": "Dracula Pro Ultra",
+    "theme_id": null,
+    "colors": {
+      "header_background": "1e1f29",
+      "header_primary": "f8f8f2",
+      "highlight": "f1fa8c",
+      "danger": "ff5555",
+      "success": "50fa7b",
+      "love": "ff79c6",
+      "secondary": "282a36",
+      "quaternary": "ff79c6",
+      "highlight_text": "282a36",
+      "selected": "44475a",
+      "primary": "f8f8f2",
+      "tertiary": "bd93f9",
+      "hover": "21222c"
+    }
+  },
+  "fields_count": 1,
+  "files": [
+    {
+      "field_id": 714,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 14040
+    }
+  ]
+}

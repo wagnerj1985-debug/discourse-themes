@@ -1,0 +1,881 @@
+{
+  "id": -2,
+  "name": "Horizon",
+  "user_selectable": false,
+  "color_scheme": null,
+  "fields_count": 109,
+  "files": [
+    {
+      "field_id": 566,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "color_definitions",
+      "filename": "common_color_definitions.txt",
+      "bytes": 4215
+    },
+    {
+      "field_id": 564,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_dark",
+      "filename": "common_screenshot_dark.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 563,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_light",
+      "filename": "common_screenshot_light.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 567,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 595
+    },
+    {
+      "field_id": 569,
+      "target_id": 1,
+      "target_name": "desktop",
+      "name": "scss",
+      "filename": "desktop_scss.scss",
+      "bytes": 63
+    },
+    {
+      "field_id": 700,
+      "target_id": 3,
+      "target_name": "settings",
+      "name": "yaml",
+      "filename": "settings_yaml.yml",
+      "bytes": 54
+    },
+    {
+      "field_id": 588,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ar",
+      "filename": "translations_ar.txt",
+      "bytes": 1190
+    },
+    {
+      "field_id": 589,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "be",
+      "filename": "translations_be.txt",
+      "bytes": 218
+    },
+    {
+      "field_id": 590,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "bg",
+      "filename": "translations_bg.txt",
+      "bytes": 362
+    },
+    {
+      "field_id": 591,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "bs_BA",
+      "filename": "translations_bs_BA.txt",
+      "bytes": 447
+    },
+    {
+      "field_id": 592,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ca",
+      "filename": "translations_ca.txt",
+      "bytes": 461
+    },
+    {
+      "field_id": 593,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "cs",
+      "filename": "translations_cs.txt",
+      "bytes": 840
+    },
+    {
+      "field_id": 594,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "da",
+      "filename": "translations_da.txt",
+      "bytes": 452
+    },
+    {
+      "field_id": 595,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "de",
+      "filename": "translations_de.yml",
+      "bytes": 964
+    },
+    {
+      "field_id": 596,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "el",
+      "filename": "translations_el.txt",
+      "bytes": 752
+    },
+    {
+      "field_id": 597,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en",
+      "filename": "translations_en.yml",
+      "bytes": 650
+    },
+    {
+      "field_id": 598,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en_GB",
+      "filename": "translations_en_GB.txt",
+      "bytes": 200
+    },
+    {
+      "field_id": 599,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "es",
+      "filename": "translations_es.txt",
+      "bytes": 675
+    },
+    {
+      "field_id": 600,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "et",
+      "filename": "translations_et.txt",
+      "bytes": 315
+    },
+    {
+      "field_id": 601,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "fa_IR",
+      "filename": "translations_fa_IR.txt",
+      "bytes": 444
+    },
+    {
+      "field_id": 602,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "fi",
+      "filename": "translations_fi.txt",
+      "bytes": 634
+    },
+    {
+      "field_id": 603,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "fr",
+      "filename": "translations_fr.txt",
+      "bytes": 971
+    },
+    {
+      "field_id": 604,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "gl",
+      "filename": "translations_gl.txt",
+      "bytes": 398
+    },
+    {
+      "field_id": 605,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "he",
+      "filename": "translations_he.txt",
+      "bytes": 710
+    },
+    {
+      "field_id": 606,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "hr",
+      "filename": "translations_hr.txt",
+      "bytes": 532
+    },
+    {
+      "field_id": 607,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "hu",
+      "filename": "translations_hu.txt",
+      "bytes": 658
+    },
+    {
+      "field_id": 608,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "hy",
+      "filename": "translations_hy.txt",
+      "bytes": 318
+    },
+    {
+      "field_id": 609,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "id",
+      "filename": "translations_id.txt",
+      "bytes": 325
+    },
+    {
+      "field_id": 610,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "it",
+      "filename": "translations_it.txt",
+      "bytes": 621
+    },
+    {
+      "field_id": 611,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ja",
+      "filename": "translations_ja.txt",
+      "bytes": 514
+    },
+    {
+      "field_id": 612,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ko",
+      "filename": "translations_ko.txt",
+      "bytes": 347
+    },
+    {
+      "field_id": 613,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "lt",
+      "filename": "translations_lt.txt",
+      "bytes": 508
+    },
+    {
+      "field_id": 614,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "lv",
+      "filename": "translations_lv.txt",
+      "bytes": 324
+    },
+    {
+      "field_id": 615,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "nb_NO",
+      "filename": "translations_nb_NO.txt",
+      "bytes": 304
+    },
+    {
+      "field_id": 616,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "nl",
+      "filename": "translations_nl.txt",
+      "bytes": 662
+    },
+    {
+      "field_id": 617,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "pl_PL",
+      "filename": "translations_pl_PL.txt",
+      "bytes": 1087
+    },
+    {
+      "field_id": 618,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "pt",
+      "filename": "translations_pt.txt",
+      "bytes": 455
+    },
+    {
+      "field_id": 619,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "pt_BR",
+      "filename": "translations_pt_BR.txt",
+      "bytes": 672
+    },
+    {
+      "field_id": 620,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ro",
+      "filename": "translations_ro.txt",
+      "bytes": 609
+    },
+    {
+      "field_id": 621,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ru",
+      "filename": "translations_ru.txt",
+      "bytes": 1032
+    },
+    {
+      "field_id": 622,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "sk",
+      "filename": "translations_sk.txt",
+      "bytes": 771
+    },
+    {
+      "field_id": 623,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "sl",
+      "filename": "translations_sl.txt",
+      "bytes": 497
+    },
+    {
+      "field_id": 624,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "sq",
+      "filename": "translations_sq.txt",
+      "bytes": 294
+    },
+    {
+      "field_id": 625,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "sr",
+      "filename": "translations_sr.txt",
+      "bytes": 318
+    },
+    {
+      "field_id": 626,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "sv",
+      "filename": "translations_sv.txt",
+      "bytes": 482
+    },
+    {
+      "field_id": 627,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "sw",
+      "filename": "translations_sw.txt",
+      "bytes": 312
+    },
+    {
+      "field_id": 628,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "te",
+      "filename": "translations_te.txt",
+      "bytes": 381
+    },
+    {
+      "field_id": 629,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "th",
+      "filename": "translations_th.txt",
+      "bytes": 282
+    },
+    {
+      "field_id": 630,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "tr_TR",
+      "filename": "translations_tr_TR.txt",
+      "bytes": 655
+    },
+    {
+      "field_id": 631,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ug",
+      "filename": "translations_ug.txt",
+      "bytes": 568
+    },
+    {
+      "field_id": 632,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "uk",
+      "filename": "translations_uk.txt",
+      "bytes": 1070
+    },
+    {
+      "field_id": 633,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "ur",
+      "filename": "translations_ur.txt",
+      "bytes": 582
+    },
+    {
+      "field_id": 634,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "vi",
+      "filename": "translations_vi.txt",
+      "bytes": 608
+    },
+    {
+      "field_id": 635,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "zh_CN",
+      "filename": "translations_zh_CN.txt",
+      "bytes": 604
+    },
+    {
+      "field_id": 636,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "zh_TW",
+      "filename": "translations_zh_TW.txt",
+      "bytes": 348
+    },
+    {
+      "field_id": 638,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "buttons",
+      "filename": "extra_scss_buttons.txt",
+      "bytes": 2538
+    },
+    {
+      "field_id": 639,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "categories-view",
+      "filename": "extra_scss_categories-view.txt",
+      "bytes": 7235
+    },
+    {
+      "field_id": 640,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "chat",
+      "filename": "extra_scss_chat.txt",
+      "bytes": 2352
+    },
+    {
+      "field_id": 641,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "color-choice",
+      "filename": "extra_scss_color-choice.txt",
+      "bytes": 633
+    },
+    {
+      "field_id": 694,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "compatibility",
+      "filename": "extra_scss_compatibility.txt",
+      "bytes": 1612
+    },
+    {
+      "field_id": 644,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "composer",
+      "filename": "extra_scss_composer.txt",
+      "bytes": 2155
+    },
+    {
+      "field_id": 643,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "composer-peek-mode",
+      "filename": "extra_scss_composer-peek-mode.txt",
+      "bytes": 1600
+    },
+    {
+      "field_id": 645,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "desktop-full-width",
+      "filename": "extra_scss_desktop-full-width.txt",
+      "bytes": 5378
+    },
+    {
+      "field_id": 646,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "desktop-horizon-fixes",
+      "filename": "extra_scss_desktop-horizon-fixes.txt",
+      "bytes": 1388
+    },
+    {
+      "field_id": 758,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "discourse-events",
+      "filename": "extra_scss_discourse-events.txt",
+      "bytes": 93
+    },
+    {
+      "field_id": 697,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "experimental-screen",
+      "filename": "extra_scss_experimental-screen.txt",
+      "bytes": 3979
+    },
+    {
+      "field_id": 647,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "header",
+      "filename": "extra_scss_header.html",
+      "bytes": 1843
+    },
+    {
+      "field_id": 648,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "hiddenstuff",
+      "filename": "extra_scss_hiddenstuff.txt",
+      "bytes": 352
+    },
+    {
+      "field_id": 699,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "high-context-cards",
+      "filename": "extra_scss_high-context-cards.txt",
+      "bytes": 6945
+    },
+    {
+      "field_id": 649,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "login",
+      "filename": "extra_scss_login.txt",
+      "bytes": 278
+    },
+    {
+      "field_id": 650,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "main",
+      "filename": "extra_scss_main.txt",
+      "bytes": 2999
+    },
+    {
+      "field_id": 651,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "misc",
+      "filename": "extra_scss_misc.txt",
+      "bytes": 3140
+    },
+    {
+      "field_id": 652,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "mobile-stuff",
+      "filename": "extra_scss_mobile-stuff.txt",
+      "bytes": 4905
+    },
+    {
+      "field_id": 653,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "nav-pills",
+      "filename": "extra_scss_nav-pills.txt",
+      "bytes": 1440
+    },
+    {
+      "field_id": 655,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "sidebar",
+      "filename": "extra_scss_sidebar.txt",
+      "bytes": 2175
+    },
+    {
+      "field_id": 654,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "sidebar-new-topic-button",
+      "filename": "extra_scss_sidebar-new-topic-button.txt",
+      "bytes": 2552
+    },
+    {
+      "field_id": 657,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "topic",
+      "filename": "extra_scss_topic.txt",
+      "bytes": 2673
+    },
+    {
+      "field_id": 656,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "topic-cards",
+      "filename": "extra_scss_topic-cards.txt",
+      "bytes": 13815
+    },
+    {
+      "field_id": 703,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "topic-voting",
+      "filename": "extra_scss_topic-voting.txt",
+      "bytes": 691
+    },
+    {
+      "field_id": 658,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "variables",
+      "filename": "extra_scss_variables.txt",
+      "bytes": 126
+    },
+    {
+      "field_id": 659,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "welcome-banner",
+      "filename": "extra_scss_welcome-banner.txt",
+      "bytes": 2666
+    },
+    {
+      "field_id": 570,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/composer-peek-toggle-connector.js",
+      "filename": "javascript_discourse_api-initializers_composer-peek-toggle-connector.js",
+      "bytes": 249
+    },
+    {
+      "field_id": 571,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/full-width-logo-behavior.js",
+      "filename": "javascript_discourse_api-initializers_full-width-logo-behavior.js",
+      "bytes": 433
+    },
+    {
+      "field_id": 572,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/hamburger-click-outside-transformer.js",
+      "filename": "javascript_discourse_api-initializers_hamburger-click-outside-transformer.js",
+      "bytes": 268
+    },
+    {
+      "field_id": 573,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/horizon.gjs",
+      "filename": "javascript_discourse_api-initializers_horizon.gjs",
+      "bytes": 388
+    },
+    {
+      "field_id": 574,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/reposition-bulk-select.js",
+      "filename": "javascript_discourse_api-initializers_reposition-bulk-select.js",
+      "bytes": 191
+    },
+    {
+      "field_id": 575,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/sidebar-new-topic-button-connector.js",
+      "filename": "javascript_discourse_api-initializers_sidebar-new-topic-button-connector.js",
+      "bytes": 246
+    },
+    {
+      "field_id": 698,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/high-context-topic-card.gjs",
+      "filename": "javascript_discourse_components_card_high-context-topic-card.gjs",
+      "bytes": 10326
+    },
+    {
+      "field_id": 576,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/topic-activity-column.gjs",
+      "filename": "javascript_discourse_components_card_topic-activity-column.gjs",
+      "bytes": 1261
+    },
+    {
+      "field_id": 577,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/topic-category-column.gjs",
+      "filename": "javascript_discourse_components_card_topic-category-column.gjs",
+      "bytes": 206
+    },
+    {
+      "field_id": 578,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/topic-creator-column.gjs",
+      "filename": "javascript_discourse_components_card_topic-creator-column.gjs",
+      "bytes": 422
+    },
+    {
+      "field_id": 579,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/topic-likes-column.gjs",
+      "filename": "javascript_discourse_components_card_topic-likes-column.gjs",
+      "bytes": 423
+    },
+    {
+      "field_id": 580,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/topic-replies-column.gjs",
+      "filename": "javascript_discourse_components_card_topic-replies-column.gjs",
+      "bytes": 495
+    },
+    {
+      "field_id": 581,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/card/topic-status-column.gjs",
+      "filename": "javascript_discourse_components_card_topic-status-column.gjs",
+      "bytes": 576
+    },
+    {
+      "field_id": 582,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/composer-peek-mode-toggle.gjs",
+      "filename": "javascript_discourse_components_composer-peek-mode-toggle.gjs",
+      "bytes": 1133
+    },
+    {
+      "field_id": 583,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/experimental-screen.gjs",
+      "filename": "javascript_discourse_components_experimental-screen.gjs",
+      "bytes": 1789
+    },
+    {
+      "field_id": 584,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/sidebar-new-topic-button.gjs",
+      "filename": "javascript_discourse_components_sidebar-new-topic-button.gjs",
+      "bytes": 4012
+    },
+    {
+      "field_id": 585,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/user-color-palette-menu-item.gjs",
+      "filename": "javascript_discourse_components_user-color-palette-menu-item.gjs",
+      "bytes": 1072
+    },
+    {
+      "field_id": 586,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/user-color-palette-selector.gjs",
+      "filename": "javascript_discourse_components_user-color-palette-selector.gjs",
+      "bytes": 6203
+    },
+    {
+      "field_id": 587,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/initializers/topic-list-columns.gjs",
+      "filename": "javascript_discourse_initializers_topic-list-columns.gjs",
+      "bytes": 6184
+    },
+    {
+      "field_id": 753,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/lib/topic-activity.js",
+      "filename": "javascript_discourse_lib_topic-activity.js",
+      "bytes": 429
+    },
+    {
+      "field_id": 702,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/lib/topic-status-badge.js",
+      "filename": "javascript_discourse_lib_topic-status-badge.js",
+      "bytes": 364
+    },
+    {
+      "field_id": 754,
+      "target_id": 7,
+      "target_name": "target_7",
+      "name": "acceptance/high-context-topic-card-test.gjs",
+      "filename": "target_7_acceptance_high-context-topic-card-test.gjs",
+      "bytes": 2297
+    },
+    {
+      "field_id": 755,
+      "target_id": 7,
+      "target_name": "target_7",
+      "name": "acceptance/nested-suggested-navigation-test.gjs",
+      "filename": "target_7_acceptance_nested-suggested-navigation-test.gjs",
+      "bytes": 5037
+    },
+    {
+      "field_id": 757,
+      "target_id": 7,
+      "target_name": "target_7",
+      "name": "acceptance/sidebar-new-topic-button-test.gjs",
+      "filename": "target_7_acceptance_sidebar-new-topic-button-test.gjs",
+      "bytes": 2051
+    },
+    {
+      "field_id": 695,
+      "target_id": 7,
+      "target_name": "target_7",
+      "name": "acceptance/topic-activity-column-test.gjs",
+      "filename": "target_7_acceptance_topic-activity-column-test.gjs",
+      "bytes": 2329
+    },
+    {
+      "field_id": 696,
+      "target_id": 7,
+      "target_name": "target_7",
+      "name": "integration/helpers/action-test.js",
+      "filename": "target_7_integration_helpers_action-test.js",
+      "bytes": 1870
+    },
+    {
+      "field_id": 701,
+      "target_id": 8,
+      "target_name": "target_8",
+      "name": "0001-convert-topic-card-context-to-boolean",
+      "filename": "target_8_0001-convert-topic-card-context-to-boolean.txt",
+      "bytes": 224
+    },
+    {
+      "field_id": 565,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 3927
+    }
+  ]
+}

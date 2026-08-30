@@ -1,0 +1,36 @@
+{
+  "id": 37,
+  "name": "Onyx",
+  "user_selectable": true,
+  "color_scheme": {
+    "id": 42,
+    "name": "Onyx",
+    "theme_id": null,
+    "colors": {
+      "primary": "fafafa",
+      "secondary": "09090b",
+      "tertiary": "8b5cf6",
+      "quaternary": "06b6d4",
+      "header_background": "09090b",
+      "header_primary": "fafafa",
+      "highlight": "f59e0b",
+      "highlight_text": "09090b",
+      "hover": "18181b",
+      "selected": "27272a",
+      "danger": "f43f5e",
+      "success": "10b981",
+      "love": "f472b6"
+    }
+  },
+  "fields_count": 1,
+  "files": [
+    {
+      "field_id": 716,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 12801
+    }
+  ]
+}

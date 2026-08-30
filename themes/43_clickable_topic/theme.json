@@ -1,0 +1,41 @@
+{
+  "id": 43,
+  "name": "Clickable Topic",
+  "user_selectable": false,
+  "color_scheme": null,
+  "fields_count": 4,
+  "files": [
+    {
+      "field_id": 789,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 131
+    },
+    {
+      "field_id": 790,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/api-initializers/clickable-topic-row.js",
+      "filename": "javascript_discourse_api-initializers_clickable-topic-row.js",
+      "bytes": 849
+    },
+    {
+      "field_id": 791,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/connectors/above-latest-topic-list-item/clickable-topic-row.gjs",
+      "filename": "javascript_discourse_connectors_above-latest-topic-list-item_clickable-topic-row.gjs",
+      "bytes": 1134
+    },
+    {
+      "field_id": 788,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 261
+    }
+  ]
+}

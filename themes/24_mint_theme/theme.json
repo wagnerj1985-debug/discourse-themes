@@ -1,0 +1,123 @@
+{
+  "id": 24,
+  "name": "Mint Theme",
+  "user_selectable": true,
+  "color_scheme": {
+    "id": 39,
+    "name": "mint-light",
+    "theme_id": 24,
+    "colors": {
+      "secondary": "f6fbfc",
+      "tertiary": "4f8a7c",
+      "quaternary": "e45735",
+      "header_background": "ffffff",
+      "header_primary": "111111",
+      "highlight": "ffff4d",
+      "selected": "e3efec",
+      "hover": "e3efec",
+      "danger": "c80001",
+      "success": "090",
+      "love": "fa6c8d",
+      "primary": "454545"
+    }
+  },
+  "fields_count": 12,
+  "files": [
+    {
+      "field_id": 682,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "color_definitions",
+      "filename": "common_color_definitions.txt",
+      "bytes": 126
+    },
+    {
+      "field_id": 680,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_dark",
+      "filename": "common_screenshot_dark.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 679,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "screenshot_light",
+      "filename": "common_screenshot_light.txt",
+      "bytes": 0
+    },
+    {
+      "field_id": 683,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 6927
+    },
+    {
+      "field_id": 684,
+      "target_id": 1,
+      "target_name": "desktop",
+      "name": "scss",
+      "filename": "desktop_scss.scss",
+      "bytes": 924
+    },
+    {
+      "field_id": 687,
+      "target_id": 2,
+      "target_name": "mobile",
+      "name": "scss",
+      "filename": "mobile_scss.scss",
+      "bytes": 69
+    },
+    {
+      "field_id": 686,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en",
+      "filename": "translations_en.yml",
+      "bytes": 118
+    },
+    {
+      "field_id": 688,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "chat",
+      "filename": "extra_scss_chat.txt",
+      "bytes": 686
+    },
+    {
+      "field_id": 689,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "sidebar",
+      "filename": "extra_scss_sidebar.txt",
+      "bytes": 755
+    },
+    {
+      "field_id": 690,
+      "target_id": 5,
+      "target_name": "extra_scss",
+      "name": "variables",
+      "filename": "extra_scss_variables.txt",
+      "bytes": 728
+    },
+    {
+      "field_id": 685,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/connectors/above-main-container/mint-component-extensions.gjs",
+      "filename": "javascript_discourse_connectors_above-main-container_mint-component-extensions.gjs",
+      "bytes": 641
+    },
+    {
+      "field_id": 681,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 820
+    }
+  ]
+}

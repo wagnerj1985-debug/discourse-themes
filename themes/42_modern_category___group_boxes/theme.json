@@ -1,0 +1,89 @@
+{
+  "id": 42,
+  "name": "Modern Category + Group Boxes",
+  "user_selectable": false,
+  "color_scheme": null,
+  "fields_count": 10,
+  "files": [
+    {
+      "field_id": 779,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 6897
+    },
+    {
+      "field_id": 786,
+      "target_id": 2,
+      "target_name": "mobile",
+      "name": "scss",
+      "filename": "mobile_scss.scss",
+      "bytes": 1136
+    },
+    {
+      "field_id": 787,
+      "target_id": 3,
+      "target_name": "settings",
+      "name": "yaml",
+      "filename": "settings_yaml.yml",
+      "bytes": 1090
+    },
+    {
+      "field_id": 785,
+      "target_id": 4,
+      "target_name": "translations",
+      "name": "en",
+      "filename": "translations_en.yml",
+      "bytes": 177
+    },
+    {
+      "field_id": 780,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/category-box.gjs",
+      "filename": "javascript_discourse_components_category-box.gjs",
+      "bytes": 4485
+    },
+    {
+      "field_id": 781,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/category-boxes.gjs",
+      "filename": "javascript_discourse_components_category-boxes.gjs",
+      "bytes": 268
+    },
+    {
+      "field_id": 782,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/category-header.gjs",
+      "filename": "javascript_discourse_components_category-header.gjs",
+      "bytes": 236
+    },
+    {
+      "field_id": 783,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/components/custom-category-boxes.gjs",
+      "filename": "javascript_discourse_components_custom-category-boxes.gjs",
+      "bytes": 3281
+    },
+    {
+      "field_id": 784,
+      "target_id": 6,
+      "target_name": "javascript",
+      "name": "discourse/initializers/initialize-category-boxes.js",
+      "filename": "javascript_discourse_initializers_initialize-category-boxes.js",
+      "bytes": 242
+    },
+    {
+      "field_id": 778,
+      "target_id": 9,
+      "target_name": "about",
+      "name": "about",
+      "filename": "about_about.yml",
+      "bytes": 129
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": 45,
+  "name": "Custom Background",
+  "user_selectable": false,
+  "color_scheme": null,
+  "fields_count": 1,
+  "files": [
+    {
+      "field_id": 805,
+      "target_id": 0,
+      "target_name": "common",
+      "name": "scss",
+      "filename": "common_scss.scss",
+      "bytes": 176
+    }
+  ]
+}
