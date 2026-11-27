@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256.00 256.00" role="img" aria-label="W-MAKE">
+    <defs>
+      <linearGradient id="hex" gradientUnits="userSpaceOnUse" x1="12.8" y1="12.8" x2="243.2" y2="243.2">
+        <stop offset="0" stop-color="#22e0ff"/>
+        <stop offset="0.48" stop-color="#3aa0ff"/>
+        <stop offset="1" stop-color="#7a5cff"/>
+      </linearGradient>
+    </defs>
+    <polygon points="128.00,12.80 227.77,70.40 227.77,185.60 128.00,243.20 28.23,185.60 28.23,70.40" fill="url(#hex)"/>
+    <polygon points="128.00,12.80 227.77,70.40 227.77,185.60 128.00,243.20 28.23,185.60 28.23,70.40" fill="none" stroke="#ffffff" stroke-opacity="0.88" stroke-width="2.88"/>
+    <path d="M72.80 89.60 L100.40 176.00 L128.00 123.20 L155.60 176.00 L183.20 89.60" fill="none" stroke="#ffffff" stroke-width="18.00" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="72.80" cy="89.60" r="9.90" fill="#e8fbff"/><circle cx="128.00" cy="123.20" r="9.90" fill="#e8fbff"/><circle cx="183.20" cy="89.60" r="9.90" fill="#e8fbff"/>
+    </svg>

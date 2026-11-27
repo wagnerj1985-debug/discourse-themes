@@ -1,1 +1,16 @@
-body { background-image: url(} + up.url + %q{) !important; background-size: cover !important; background-attachment: fixed !important; background-position: center !important; }
+// Atmospheric background. The image stays behind a dark scrim so topic text
+// keeps contrast. $background is the theme upload "background".
+body {
+  background-color: #070910 !important;
+  background-image:
+    linear-gradient(
+      180deg,
+      rgba(7, 9, 16, 0.84) 0%,
+      rgba(7, 9, 16, 0.58) 40%,
+      rgba(7, 9, 16, 0.88) 100%
+    ),
+    url($background) !important;
+  background-size: cover !important;
+  background-attachment: fixed !important;
+  background-position: center center !important;
+}
